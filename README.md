@@ -1,4 +1,4 @@
-# TP : API d'Interopérabilité Médicale avec Django REST Framework & FHIR
+#  API d'Interopérabilité Médicale avec Django REST Framework & FHIR
 
 Ce projet implémente une API REST sécurisée et filtrable, conforme au standard **HL7 FHIR** pour :
 - **Patient** (FHIR `Patient`)
